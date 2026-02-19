@@ -1,0 +1,328 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Inter, Arial, sans-serif;
+  }
+  
+  body {
+    background: #050505;
+    color: white;
+  }
+  
+  .app {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .header {
+    background: #0b0b0b;
+    border-bottom: 1px solid rgba(255, 215, 0, 0.15);
+    padding: 18px 22px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  
+  .logo {
+    font-weight: 800;
+    font-size: 18px;
+    letter-spacing: 1px;
+  }
+  
+  .logoGold {
+    color: gold;
+  }
+  
+  .pro {
+    color: #fff;
+    opacity: 0.8;
+    font-weight: 600;
+  }
+  
+  .nav {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+  
+  .navBtn {
+    background: transparent;
+    border: 1px solid rgba(255, 215, 0, 0.25);
+    color: white;
+    padding: 8px 14px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: 0.2s;
+  }
+  
+  .navBtn:hover {
+    border: 1px solid gold;
+    transform: translateY(-2px);
+  }
+  
+  .logoutBtn {
+    background: rgba(255, 0, 0, 0.12);
+    border: 1px solid rgba(255, 0, 0, 0.3);
+    color: white;
+    padding: 8px 14px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: 0.2s;
+  }
+  
+  .logoutBtn:hover {
+    transform: translateY(-2px);
+  }
+  
+  .main {
+    flex: 1;
+    padding: 25px;
+    max-width: 1100px;
+    margin: 0 auto;
+    width: 100%;
+  }
+  
+  .card {
+    background: rgba(15, 15, 15, 0.95);
+    border: 1px solid rgba(255, 215, 0, 0.15);
+    border-radius: 18px;
+    padding: 25px;
+    box-shadow: 0px 0px 35px rgba(255, 215, 0, 0.05);
+  }
+  
+  .wideCard {
+    margin-top: 25px;
+  }
+  
+  .title {
+    font-size: 30px;
+    font-weight: 900;
+    margin-bottom: 10px;
+  }
+  
+  .subtitle {
+    opacity: 0.8;
+    margin-bottom: 18px;
+    line-height: 1.5;
+  }
+  
+  .form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  
+  .label {
+    font-weight: 700;
+    margin-top: 5px;
+    opacity: 0.9;
+  }
+  
+  .input {
+    padding: 12px;
+    border-radius: 10px;
+    border: 1px solid rgba(255, 215, 0, 0.15);
+    background: rgba(0, 0, 0, 0.5);
+    color: white;
+    outline: none;
+  }
+  
+  .input:focus {
+    border: 1px solid gold;
+  }
+  
+  .btnGold {
+    background: linear-gradient(90deg, #ffd700, #b8860b);
+    border: none;
+    padding: 12px;
+    border-radius: 12px;
+    cursor: pointer;
+    font-weight: 900;
+    margin-top: 10px;
+    color: black;
+    transition: 0.2s;
+  }
+  
+  .btnGold:hover {
+    transform: translateY(-2px);
+    filter: brightness(1.1);
+  }
+  
+  .btnGray {
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    padding: 12px;
+    border-radius: 12px;
+    cursor: pointer;
+    font-weight: 800;
+    margin-top: 10px;
+    color: white;
+  }
+  
+  .divider {
+    height: 1px;
+    background: rgba(255, 215, 0, 0.12);
+    margin: 20px 0;
+  }
+  
+  .miniText {
+    font-size: 12px;
+    opacity: 0.6;
+    margin-top: 10px;
+  }
+  
+  .pageTitle {
+    font-size: 34px;
+    font-weight: 900;
+  }
+  
+  .pageSubtitle {
+    margin-top: 8px;
+    opacity: 0.8;
+    margin-bottom: 20px;
+  }
+  
+  .goldText {
+    color: gold;
+    font-weight: 900;
+  }
+  
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 16px;
+    margin-top: 20px;
+  }
+  
+  .statCard {
+    background: rgba(12, 12, 12, 0.9);
+    border: 1px solid rgba(255, 215, 0, 0.12);
+    border-radius: 18px;
+    padding: 18px;
+  }
+  
+  .statTitle {
+    font-size: 14px;
+    opacity: 0.7;
+    font-weight: 700;
+  }
+  
+  .statNumber {
+    font-size: 28px;
+    font-weight: 900;
+    margin-top: 10px;
+    color: gold;
+  }
+  
+  .statInfo {
+    font-size: 12px;
+    opacity: 0.6;
+    margin-top: 6px;
+  }
+  
+  .sectionTitle {
+    font-size: 20px;
+    font-weight: 900;
+    margin-bottom: 10px;
+  }
+  
+  .sectionText {
+    opacity: 0.8;
+    line-height: 1.5;
+    margin-bottom: 15px;
+  }
+  
+  .table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+  }
+  
+  .table th,
+  .table td {
+    border-bottom: 1px solid rgba(255, 215, 0, 0.12);
+    padding: 12px;
+    text-align: left;
+  }
+  
+  .table th {
+    color: gold;
+    font-weight: 900;
+  }
+  
+  .statusHot {
+    color: gold;
+    font-weight: 900;
+  }
+  
+  .statusWarm {
+    color: orange;
+    font-weight: 900;
+  }
+  
+  .statusCold {
+    color: #999;
+    font-weight: 900;
+  }
+  
+  .automationCard {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+  
+  .pricingGrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 16px;
+    margin-top: 25px;
+  }
+  
+  .pricingCard {
+    background: rgba(12, 12, 12, 0.9);
+    border: 1px solid rgba(255, 215, 0, 0.12);
+    border-radius: 18px;
+    padding: 20px;
+    text-align: center;
+  }
+  
+  .pricingCard.premium {
+    border: 2px solid gold;
+    box-shadow: 0px 0px 40px rgba(255, 215, 0, 0.08);
+  }
+  
+  .pricingTitle {
+    font-size: 20px;
+    font-weight: 900;
+  }
+  
+  .pricingPrice {
+    font-size: 30px;
+    font-weight: 900;
+    margin: 15px 0;
+  }
+  
+  .pricingList {
+    list-style: none;
+    text-align: left;
+    margin-top: 10px;
+    opacity: 0.85;
+  }
+  
+  .pricingList li {
+    margin: 10px 0;
+  }
+  
+  .footer {
+    text-align: center;
+    padding: 20px;
+    background: #0b0b0b;
+    border-top: 1px solid rgba(255, 215, 0, 0.12);
+    font-size: 12px;
+    opacity: 0.7;
+  }
+  
